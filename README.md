@@ -1,8 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Aniket%20Patel&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Founder%20%26%20CEO%20%C2%B7%20AlgoMaple&descSize=18&descAlignY=58" alt="Aniket Patel" />
+<img src="./assets/banner.svg" alt="Aniket Patel · Founder & CEO, AlgoMaple" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2EA043&center=true&vCenter=true&width=640&lines=Founder+%26+CEO+%40+AlgoMaple;MCA+%40+NIT+Jamshedpur+%E2%80%A2+NIMCET+AIR+555;Full-stack+%E2%80%A2+Algorithms+%E2%80%A2+Quant+Research;Code.+Solve.+Innovate.+Repeat." alt="Typing intro" />
 
 <a href="https://www.linkedin.com/in/aniket-patel-algomaple"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:mailofaniketpatel@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -50,6 +49,6 @@ motto: "Code. Solve. Innovate. Repeat."
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="" />
+<img src="./assets/footer.svg" alt="" width="100%" />
 
 </div>
