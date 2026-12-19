@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230">
+  <style>
+    .m{font:500 16px Consolas,'Courier New',Menlo,monospace}
+    .p{fill:#2ea043}.t{fill:#e6edf3}.o{fill:#8b949e}.h{fill:#79c0ff}.y{fill:#d2a8ff}
+    .ln{opacity:0;animation:show .01s forwards}
+    .a1{animation-delay:.4s}.a2{animation-delay:1.2s}.a3{animation-delay:1.9s}.a4{animation-delay:2.6s}.a5{animation-delay:3.3s}.a6{animation-delay:4s}
+    @keyframes show{to{opacity:1}}
+    .cur{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+  </style>
+  <rect width="900" height="230" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect width="900" height="34" rx="12" fill="#161b22"/>
+  <rect y="22" width="900" height="12" fill="#161b22"/>
+  <circle cx="22" cy="17" r="6" fill="#ff5f56"/><circle cx="42" cy="17" r="6" fill="#ffbd2e"/><circle cx="62" cy="17" r="6" fill="#27c93f"/>
+  <text x="450" y="22" text-anchor="middle" class="m o" style="font-size:13px">aniket@algomaple: ~</text>
+  <text x="24" y="68" class="m ln a1"><tspan class="p">$</tspan><tspan class="t"> algomaple --status</tspan></text>
+  <text x="24" y="96" class="m ln a2"><tspan class="h">building </tspan><tspan class="t">coding assessments · DSA practice · placement prep · contests</tspan></text>
+  <text x="24" y="124" class="m ln a3"><tspan class="h">mission  </tspan><tspan class="t">fairer, smarter assessment that scales</tspan></text>
+  <text x="24" y="152" class="m ln a4"><tspan class="h">for      </tspan><tspan class="t">every student and institution</tspan></text>
+  <text x="24" y="180" class="m ln a5"><tspan class="y">✔ </tspan><tspan class="o">Code. Solve. Innovate. Repeat.</tspan></text>
+  <text x="24" y="208" class="m ln a6"><tspan class="p">$ </tspan><tspan class="t cur">█</tspan></text>
+</svg>
