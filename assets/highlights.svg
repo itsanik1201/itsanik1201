@@ -19,28 +19,28 @@
       @keyframes pulse{0%,100%{stroke-opacity:.35}50%{stroke-opacity:.9}}
     </style>
   </defs>
-  <g class="c c1" transform="translate(10,10)">
+  <g transform="translate(10,10)"><g class="c c1">
     <rect width="275" height="150" rx="14" fill="url(#card)" stroke="url(#edge)" stroke-width="2" class="glow"/>
     <text x="24" y="40" class="k">NIMCET</text>
     <text x="24" y="92" class="v">AIR 555</text>
     <text x="24" y="124" class="s">All India Rank</text>
-  </g>
-  <g class="c c2" transform="translate(315,10)">
+  </g></g>
+  <g transform="translate(315,10)"><g class="c c2">
     <rect width="275" height="150" rx="14" fill="url(#card)" stroke="url(#edge)" stroke-width="2" class="glow"/>
     <text x="24" y="40" class="k">NIT JAMSHEDPUR</text>
     <text x="24" y="92" class="v">MCA</text>
     <text x="24" y="124" class="s">2023 to 2026</text>
-  </g>
-  <g class="c c3" transform="translate(620,10)">
+  </g></g>
+  <g transform="translate(620,10)"><g class="c c3">
     <rect width="275" height="150" rx="14" fill="url(#card)" stroke="url(#edge)" stroke-width="2" class="glow"/>
     <text x="24" y="40" class="k">ALGOMAPLE</text>
     <text x="24" y="92" class="v">Founder</text>
     <text x="24" y="124" class="s">&amp; CEO</text>
-  </g>
-  <g class="c c4" transform="translate(925,10)">
+  </g></g>
+  <g transform="translate(925,10)"><g class="c c4">
     <rect width="265" height="150" rx="14" fill="url(#card)" stroke="url(#edge)" stroke-width="2" class="glow"/>
     <text x="24" y="40" class="k">SHIPPED</text>
     <text x="24" y="92" class="v">3 live</text>
     <text x="24" y="124" class="s">web apps on Vercel</text>
-  </g>
+  </g></g>
 </svg>
