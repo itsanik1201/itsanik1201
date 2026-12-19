@@ -1,62 +1,55 @@
-# Hi there, I'm Aniket Patel! 👋
+<div align="center">
 
-Welcome to my GitHub profile! I'm a developer passionate about building web applications and exploring data science.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Aniket%20Patel&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Founder%20%26%20CEO%20%C2%B7%20AlgoMaple&descSize=18&descAlignY=58" alt="Aniket Patel" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2EA043&center=true&vCenter=true&width=640&lines=Founder+%26+CEO+%40+AlgoMaple;MCA+%40+NIT+Jamshedpur+%E2%80%A2+NIMCET+AIR+555;Full-stack+%E2%80%A2+Algorithms+%E2%80%A2+Quant+Research;Code.+Solve.+Innovate.+Repeat." alt="Typing intro" />
+
+<a href="https://www.linkedin.com/in/aniket-patel-algomaple"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:mailofaniketpatel@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+</div>
 
 ---
 
-### 🛠️ Languages and Tools
+### `$ whoami`
+
+```yaml
+name: Aniket Patel
+role: Founder & CEO @ AlgoMaple
+mission: make assessment and learning fairer, smarter and easier to scale
+education:
+  - MCA, NIT Jamshedpur (2023 - 2026)
+  - BSc Electronics, DAVV Indore
+rank: NIMCET AIR 555
+experience: Quantitative Researcher & Algorithm Development @ Harion Research
+motto: "Code. Solve. Innovate. Repeat."
+```
+
+### 🛠️ Tech stack
+
 <p align="left">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-  </a>
-  <a href="https://jupyter.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/> 
-  </a>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,nodejs,express,nestjs,react,angular,tailwind&perline=9" alt="Languages and frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,redis,tensorflow,sklearn,git,github,vercel,postman&perline=9" alt="Data, ML and tools" />
 </p>
 
----
+### 🚀 Featured builds
 
-### 🔭 Featured Projects
+| Project | What it does | Built with |
+|---|---|---|
+| [**Admin Dashboard**](https://github.com/itsanik1201/adminDashboard-frontend) | Full-stack placement management: JWT auth, KPI dashboard and charts, candidates, reports, REST CRUD API ([backend](https://github.com/itsanik1201/adminDashboard-backend)) | Angular 21, TypeScript, Chart.js, GSAP, Express 5, MongoDB |
+| [**NoteStack**](https://github.com/itsanik1201/NoteStack.app) | Collaborative note sharing for students: auth, notes CRUD, search by subject or keyword | React, Tailwind, Node.js, Express, MongoDB |
+| [**Maverick AI**](https://github.com/itsanik1201/mavrick-ai) | Browser AI assistant for chatting with models and analyzing documents, with a live demo | React, Google Gemini API |
+| [**MWDTECHWEB**](https://github.com/itsanik1201/MWDTECHWEB) | Medical-tech machine learning web app, live on Vercel | Python, Jupyter, ML |
+| [**Smart Discount Allocation Engine**](https://github.com/itsanik1201/red-health) | Splits a discount budget across sales agents by weighted performance, with a reason for every allocation | Python |
+| [**Churn Modelling**](https://github.com/itsanik1201/Churn-Modelling-) | Predicts which bank customers will leave; compares Logistic Regression, SVM, Random Forest and an ANN (F1 about 0.86) | TensorFlow/Keras, scikit-learn, Pandas |
 
-Here are some of the projects I've been working on:
+### 🔭 Right now
 
-- **[Churn-Modelling](https://github.com/itsanik1201/Churn-Modelling-)**: A data science project using Jupyter Notebooks to predict customer churn.
-- **[Password Generator](https://github.com/itsanik1201/password-generator)**: A JavaScript-based tool to create secure passwords.
-- **[Mavrick AI](https://github.com/itsanik1201/mavrick-ai)**: An AI-focused project built with JavaScript.
-- **[Red Health](https://github.com/itsanik1201/red-health)**: A Python-based health application.
-- **[Webnest](https://github.com/itsanik1201/webnest)**: A web development project focusing on HTML structures.
+- 🏗️ Building **AlgoMaple**: coding assessments, DSA practice, placement prep and contests
+- 📈 Background in algorithmic strategies and market data from quant research
 
----
- 
+<div align="center">
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="" />
 
-### 📫 Connect with Me
-
-- 💼 **LinkedIn**: https://www.linkedin.com/in/aniket-patel-40742728a?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B%2FaUKHza0Tvipl7efRnQ9sg%3D%3D
-- 📧 **Email**: mailofaniketpatel@gmail.com
-- 
-
-
-<!--
-## Hi there 👋
-**itsanik1201/itsanik1201** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
+</div>
