@@ -10,7 +10,7 @@
 
 <br/><br/>
 
-<img src="./assets/highlights.svg" alt="NIMCET AIR 555 · MCA, NIT Jamshedpur · Founder & CEO, AlgoMaple · 3 live web apps" width="100%" />
+<img src="./assets/highlights.svg?v=2" alt="NIMCET AIR 555 · MCA, NIT Jamshedpur · Founder & CEO, AlgoMaple · 3 live web apps" width="100%" />
 
 </div>
 
