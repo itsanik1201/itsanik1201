@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Aniket Patel · Founder & CEO, AlgoMaple" width="100%" />
+<img src="./assets/hero-v2.svg" alt="Aniket Patel · Founder & CEO, AlgoMaple" width="100%" />
 
 <a href="https://www.linkedin.com/in/aniket-patel-algomaple"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mailofaniketpatel@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -10,25 +10,17 @@
 
 <br/><br/>
 
-<img src="./assets/highlights.svg?v=2" alt="NIMCET AIR 555 · MCA, NIT Jamshedpur · Founder & CEO, AlgoMaple · 3 live web apps" width="100%" />
+<img src="./assets/cards.svg" alt="NIMCET AIR 555 · MCA, NIT Jamshedpur · Founder & CEO, AlgoMaple · 3 live web apps" width="100%" />
 
 </div>
 
----
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ### `$ whoami`
 
-```yaml
-name: Aniket Patel
-role: Founder & CEO @ AlgoMaple
-mission: make assessment and learning fairer, smarter and easier to scale
-education:
-  - MCA, NIT Jamshedpur (2023 - 2026)
-  - BSc Electronics, DAVV Indore
-rank: NIMCET AIR 555
-experience: Quantitative Researcher & Algorithm Development @ Harion Research
-motto: "Code. Solve. Innovate. Repeat."
-```
+<img src="./assets/whoami-v2.svg" alt="Aniket Patel · Founder & CEO @ AlgoMaple · MCA, NIT Jamshedpur · NIMCET AIR 555 · Quant Researcher @ Harion Research" width="100%" />
+
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ### 🛠️ Tech stack
 
@@ -36,6 +28,8 @@ motto: "Code. Solve. Innovate. Repeat."
   <img src="https://skillicons.dev/icons?i=js,ts,python,nodejs,express,nestjs,react,angular,tailwind&perline=9" alt="Languages and frameworks" /><br/>
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,redis,tensorflow,sklearn,git,github,vercel,postman&perline=9" alt="Data, ML and tools" />
 </p>
+
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ### 🚀 Featured builds
 
@@ -47,6 +41,8 @@ motto: "Code. Solve. Innovate. Repeat."
 | **Smart Discount Allocation Engine** | Splits a discount budget across sales agents by weighted performance, with a reason for every allocation | Python | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/itsanik1201/red-health) |
 | **Churn Modelling** | Predicts which bank customers will leave; compares Logistic Regression, SVM, Random Forest and an ANN (F1 about 0.86) | TensorFlow/Keras, scikit-learn, Pandas | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/itsanik1201/Churn-Modelling-) |
 | **MWDTECHWEB** | Medical-tech machine learning web app | Python, Jupyter, ML | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/itsanik1201/MWDTECHWEB) |
+
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ### 🔭 Right now
 
