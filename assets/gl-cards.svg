@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="1200" height="190">
+  <defs><g id="bl"><circle cx="338" cy="156" r="100" fill="#D93A2B" fill-opacity="0.60"><animateTransform attributeName="transform" type="translate" values="0 0;88 -47;-53 -24;0 0" dur="10.7s" repeatCount="indefinite"/></circle><circle cx="321" cy="114" r="123" fill="#F08A6E" fill-opacity="0.56"><animateTransform attributeName="transform" type="translate" values="0 0;-20 -1;12 -0;0 0" dur="10.3s" repeatCount="indefinite"/></circle><circle cx="206" cy="60" r="93" fill="#C98A10" fill-opacity="0.44"><animateTransform attributeName="transform" type="translate" values="0 0;-101 -11;60 -5;0 0" dur="15.3s" repeatCount="indefinite"/></circle><circle cx="229" cy="63" r="158" fill="#D93A2B" fill-opacity="0.52"><animateTransform attributeName="transform" type="translate" values="0 0;-189 14;113 7;0 0" dur="11.6s" repeatCount="indefinite"/></circle><circle cx="445" cy="120" r="125" fill="#F3B6A6" fill-opacity="0.39"><animateTransform attributeName="transform" type="translate" values="0 0;65 46;-39 23;0 0" dur="13.1s" repeatCount="indefinite"/></circle><circle cx="182" cy="154" r="125" fill="#F08A6E" fill-opacity="0.53"><animateTransform attributeName="transform" type="translate" values="0 0;-132 51;79 25;0 0" dur="13.1s" repeatCount="indefinite"/></circle></g>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="40"/></filter>
+    <filter id="frost" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#16181D" flood-opacity=".14"/></filter>
+    <linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".72"/><stop offset="1" stop-color="#ffffff" stop-opacity=".38"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".35"/><stop offset="1" stop-color="#ffffff" stop-opacity=".8"/></linearGradient>
+    <linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="190" rx="22"/></clipPath>
+  <style>.v{font:800 40px Outfit,'Segoe UI',system-ui,Helvetica,Arial,sans-serif;fill:#16181D}.k{font:600 12px 'JetBrains Mono',Consolas,'Courier New',Menlo,monospace;fill:#B42A1E;letter-spacing:2.5px}.s{font:400 15px Outfit,'Segoe UI',system-ui,Helvetica,Arial,sans-serif;fill:#5B5F66}</style></defs>
+  <g clip-path="url(#frame)"><rect width="1200" height="190" fill="#FAF7F2"/><use href="#bl" filter="url(#soft)"/></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".7s" begin="0.0s" fill="freeze"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.0s" begin="0.0s" repeatCount="indefinite"/>
+      <clipPath id="c0"><rect x="12" y="22" width="282" height="146" rx="18"/></clipPath>
+    <rect x="12" y="22" width="282" height="146" rx="18" fill="#ffffff" fill-opacity=".01" filter="url(#shadow)"/>
+    <g clip-path="url(#c0)">
+      <rect x="12" y="22" width="282" height="146" fill="#FAF7F2"/>
+      <use href="#bl" filter="url(#frost)"/>
+      <rect x="12" y="22" width="282" height="146" fill="url(#gl)"/>
+      <rect x="12" y="22" width="99" height="146" fill="url(#sweep)" transform="skewX(-18)"><animate attributeName="x" values="-157;379;379" keyTimes="0;.4;1" dur="6s" begin="1.0s" repeatCount="indefinite"/></rect>
+      
+    </g>
+    <rect x="12.75" y="22.75" width="280.5" height="144.5" rx="18" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+    <rect x="13" y="23" width="280" height="73" rx="18" fill="none"/>
+      <rect x="30" y="40" width="34" height="4" rx="2" fill="#D93A2B"><animate attributeName="width" values="20;60;20" dur="3s" begin="0.0s" repeatCount="indefinite"/></rect>
+      <text x="30" y="68" class="k">NIMCET</text>
+      <text x="30" y="118" class="v">AIR 555</text>
+      <text x="30" y="148" class="s">All India Rank</text>
+    </g></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".7s" begin="0.2s" fill="freeze"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.5s" begin="-0.7s" repeatCount="indefinite"/>
+      <clipPath id="c1"><rect x="309" y="22" width="282" height="146" rx="18"/></clipPath>
+    <rect x="309" y="22" width="282" height="146" rx="18" fill="#ffffff" fill-opacity=".01" filter="url(#shadow)"/>
+    <g clip-path="url(#c1)">
+      <rect x="309" y="22" width="282" height="146" fill="#FAF7F2"/>
+      <use href="#bl" filter="url(#frost)"/>
+      <rect x="309" y="22" width="282" height="146" fill="url(#gl)"/>
+      <rect x="309" y="22" width="99" height="146" fill="url(#sweep)" transform="skewX(-18)"><animate attributeName="x" values="140;676;676" keyTimes="0;.4;1" dur="6s" begin="1.5s" repeatCount="indefinite"/></rect>
+      
+    </g>
+    <rect x="309.75" y="22.75" width="280.5" height="144.5" rx="18" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+    <rect x="310" y="23" width="280" height="73" rx="18" fill="none"/>
+      <rect x="327" y="40" width="34" height="4" rx="2" fill="#D93A2B"><animate attributeName="width" values="20;60;20" dur="3s" begin="0.3s" repeatCount="indefinite"/></rect>
+      <text x="327" y="68" class="k">NIT JAMSHEDPUR</text>
+      <text x="327" y="118" class="v">MCA</text>
+      <text x="327" y="148" class="s">2023 to 2026</text>
+    </g></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".7s" begin="0.4s" fill="freeze"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5.0s" begin="-1.4s" repeatCount="indefinite"/>
+      <clipPath id="c2"><rect x="606" y="22" width="282" height="146" rx="18"/></clipPath>
+    <rect x="606" y="22" width="282" height="146" rx="18" fill="#ffffff" fill-opacity=".01" filter="url(#shadow)"/>
+    <g clip-path="url(#c2)">
+      <rect x="606" y="22" width="282" height="146" fill="#FAF7F2"/>
+      <use href="#bl" filter="url(#frost)"/>
+      <rect x="606" y="22" width="282" height="146" fill="url(#gl)"/>
+      <rect x="606" y="22" width="99" height="146" fill="url(#sweep)" transform="skewX(-18)"><animate attributeName="x" values="437;973;973" keyTimes="0;.4;1" dur="6s" begin="2.0s" repeatCount="indefinite"/></rect>
+      
+    </g>
+    <rect x="606.75" y="22.75" width="280.5" height="144.5" rx="18" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+    <rect x="607" y="23" width="280" height="73" rx="18" fill="none"/>
+      <rect x="624" y="40" width="34" height="4" rx="2" fill="#D93A2B"><animate attributeName="width" values="20;60;20" dur="3s" begin="0.6s" repeatCount="indefinite"/></rect>
+      <text x="624" y="68" class="k">ALGOMAPLE</text>
+      <text x="624" y="118" class="v">Founder</text>
+      <text x="624" y="148" class="s">&amp; CEO</text>
+    </g></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".7s" begin="0.6s" fill="freeze"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5.5s" begin="-2.1s" repeatCount="indefinite"/>
+      <clipPath id="c3"><rect x="903" y="22" width="282" height="146" rx="18"/></clipPath>
+    <rect x="903" y="22" width="282" height="146" rx="18" fill="#ffffff" fill-opacity=".01" filter="url(#shadow)"/>
+    <g clip-path="url(#c3)">
+      <rect x="903" y="22" width="282" height="146" fill="#FAF7F2"/>
+      <use href="#bl" filter="url(#frost)"/>
+      <rect x="903" y="22" width="282" height="146" fill="url(#gl)"/>
+      <rect x="903" y="22" width="99" height="146" fill="url(#sweep)" transform="skewX(-18)"><animate attributeName="x" values="734;1270;1270" keyTimes="0;.4;1" dur="6s" begin="2.5s" repeatCount="indefinite"/></rect>
+      
+    </g>
+    <rect x="903.75" y="22.75" width="280.5" height="144.5" rx="18" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+    <rect x="904" y="23" width="280" height="73" rx="18" fill="none"/>
+      <rect x="921" y="40" width="34" height="4" rx="2" fill="#D93A2B"><animate attributeName="width" values="20;60;20" dur="3s" begin="0.9s" repeatCount="indefinite"/></rect>
+      <text x="921" y="68" class="k">SHIPPED</text>
+      <text x="921" y="118" class="v">3 live</text>
+      <text x="921" y="148" class="s">web apps on Vercel</text>
+    </g></g>
+</svg>
