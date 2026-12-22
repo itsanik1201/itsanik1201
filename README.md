@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/am-hero.svg" alt="Aniket Patel · Founder & CEO, AlgoMaple" width="100%" />
+<img src="./assets/gl2-hero.svg" alt="Aniket Patel · Founder & CEO, AlgoMaple" width="100%" />
 
 <a href="https://www.linkedin.com/in/aniket-patel-algomaple"><img src="https://img.shields.io/badge/LinkedIn-Connect-16181D?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=16181D" alt="LinkedIn" /></a>
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mailofaniketpatel@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-2F9E6B?style=for-the-badge&logo=gmail&logoColor=white&labelColor=16181D" alt="Email" /></a>
@@ -10,7 +10,7 @@
 
 <br/><br/>
 
-<img src="./assets/am-cards.svg" alt="NIMCET AIR 555 · MCA, NIT Jamshedpur · Founder & CEO, AlgoMaple · 3 live web apps" width="100%" />
+<img src="./assets/gl2-cards.svg" alt="NIMCET AIR 555 · MCA, NIT Jamshedpur · Founder & CEO, AlgoMaple · 3 live web apps" width="100%" />
 
 </div>
 
@@ -18,7 +18,7 @@
 
 ### `$ whoami`
 
-<img src="./assets/am-whoami.svg" alt="Aniket Patel · Founder & CEO @ AlgoMaple · MCA, NIT Jamshedpur · NIMCET AIR 555 · Quant Researcher @ Harion Research" width="100%" />
+<img src="./assets/gl2-whoami.svg" alt="Aniket Patel · Founder & CEO @ AlgoMaple · MCA, NIT Jamshedpur · NIMCET AIR 555 · Quant Researcher @ Harion Research" width="100%" />
 
 <img src="./assets/am-divider.svg" alt="" width="100%" />
 
@@ -46,7 +46,7 @@
 
 ### 🍁 Right now
 
-<img src="./assets/am-now.svg" alt="Building AlgoMaple Assess and AlgoMaple Practice" width="100%" />
+<img src="./assets/gl2-now.svg" alt="Building AlgoMaple Assess and AlgoMaple Practice" width="100%" />
 
 - 📈 Background in algorithmic strategies and market data from quant research at Harion Research
 
