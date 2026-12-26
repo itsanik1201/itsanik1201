@@ -55,8 +55,8 @@
     <rect x="607" y="23" width="280" height="73" rx="18" fill="none"/>
       <rect x="624" y="40" width="34" height="4" rx="2" fill="#D93A2B"><animate attributeName="width" values="20;60;20" dur="3s" begin="0.6s" repeatCount="indefinite"/></rect>
       <text x="624" y="68" class="k">ALGOMAPLE</text>
-      <text x="624" y="118" class="v">Founder</text>
-      <text x="624" y="148" class="s">&amp; CEO</text>
+      <text x="624" y="118" class="v">Building</text>
+      <text x="624" y="148" class="s">Assess &amp; Practice</text>
     </g></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".7s" begin="0.6s" fill="freeze"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5.5s" begin="-2.1s" repeatCount="indefinite"/>
       <clipPath id="c3"><rect x="903" y="22" width="282" height="146" rx="18"/></clipPath>
     <rect x="903" y="22" width="282" height="146" rx="18" fill="#ffffff" fill-opacity=".01" filter="url(#shadow)"/>
