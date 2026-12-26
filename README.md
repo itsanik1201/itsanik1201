@@ -6,9 +6,7 @@
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mailofaniketpatel@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-2F9E6B?style=for-the-badge&logo=gmail&logoColor=white&labelColor=16181D" alt="Email" /></a>
 <a href="https://algomaple.com"><img src="https://img.shields.io/badge/Visit-AlgoMaple-D93A2B?style=for-the-badge&labelColor=16181D" alt="Visit AlgoMaple" /></a>
 
-<sub>📫 mailofaniketpatel@gmail.com</sub>
-
-<br/><br/>
+<br/>
 
 <img src="./assets/gl2-cards.svg" alt="NIMCET AIR 555 · MCA, NIT Jamshedpur · Building AlgoMaple · 3 live web apps" width="100%" />
 
