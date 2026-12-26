@@ -18,7 +18,7 @@
 
 ### `$ whoami`
 
-<img src="./assets/gl2-whoami.svg" alt="Aniket Patel · Building AlgoMaple · MCA, NIT Jamshedpur · NIMCET AIR 555 · Quant Research Intern at Harion Research (ended March 2026)" width="100%" />
+<img src="./assets/gl2-whoami.svg" alt="Aniket Patel · Building AlgoMaple · MCA, NIT Jamshedpur · NIMCET AIR 555 · Former Quant Research Intern @ Harion Research" width="100%" />
 
 <img src="./assets/am-divider.svg" alt="" width="100%" />
 
@@ -48,7 +48,7 @@
 
 <img src="./assets/gl2-now.svg" alt="Building AlgoMaple Assess and AlgoMaple Practice" width="100%" />
 
-- 📈 Before this: a quant research internship at Harion Research (ended March 2026), working on algorithmic strategies and market data
+- 📈 Former Quant Research Intern @ Harion Research, working on algorithmic strategies and market data
 
 <div align="center">
 
